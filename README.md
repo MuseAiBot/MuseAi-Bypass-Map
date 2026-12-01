@@ -1,3 +1,5 @@
+![MuseAi](docs/header.png)
+
 # Muse AI Agentic Map
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-55e6ff.svg)](LICENSE.md)
