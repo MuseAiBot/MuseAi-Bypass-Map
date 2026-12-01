@@ -1,3 +1,13 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Bypass-Map&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Bypass-Map banner" />
+# MuseAi-Bypass-Map
+> Muse AI Agentic Map License: MIT A dependency-free, dark interactive map for exploring public internet routes by territory instead of by search-result rank.
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+</div>
+---
+
 ![MuseAi](docs/header.png)
 
 # Muse AI Agentic Map
