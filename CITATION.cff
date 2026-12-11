@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-Bypass-Map, please cite it as below."
+type: software
+title: MuseAi-Bypass-Map
+version: 0.1.0
+date-released: 2026-12-11
+abstract: "Muse AI Agentic Map License: MIT A dependency-free, dark interactive map for exploring public internet routes by territory instead of by search-result rank."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Bypass-Map"
+url: "https://museaibot.github.io/MuseAi-Bypass-Map/"
+license: MIT
+keywords:
+  - css
+  - data-visualization
+  - html
+  - interactive
+  - javascript
+  - map
+  - maps
+  - muse-ai
